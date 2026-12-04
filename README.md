@@ -1,0 +1,2 @@
+# StrukNote
+WithGoogleAIS
